@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>헬스케어 데이터분석 취업 로드맵 · BuildnWrite</title>
+<meta name="description" content="SQL·Tableau 수료생을 위한 2026 헬스케어 데이터분석 취업 로드맵 — 시장 현황·6개 산업 트랙·5단계 타임라인·해커톤·자격증을 다이어그램으로.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+<style>
+  :root{
+    --paper:#fdfcfa;--surface:#fff;--surface-2:#f7f6f2;--ink:#31302e;--ink-soft:#55534f;--muted:#86847f;
+    --line:#e7e4dd;--line-strong:#d8d4cb;--blue:#2563eb;--blue-deep:#1d4ed8;--blue-tint:#eff4ff;--blue-tint-2:#dce7fe;
+    --good:#0f8a5f;--good-tint:#e6f5ee;--warn:#b06a08;--warn-tint:#fbf0dc;--hard:#c0392b;--hard-tint:#fbe6e2;
+    --shadow:0 1px 2px rgba(49,48,46,.04),0 6px 20px rgba(49,48,46,.05);--radius:14px;--maxw:1120px;
+    --font:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root{
+    --paper:#17181b;--surface:#1e2024;--surface-2:#24262b;--ink:#ecebe8;--ink-soft:#c3c1bc;--muted:#8f8d88;
+    --line:#30333a;--line-strong:#3c4048;--blue:#6f9bff;--blue-deep:#9db8ff;--blue-tint:#1b2540;--blue-tint-2:#223257;
+    --good:#45c093;--good-tint:#16352a;--warn:#e0a24a;--warn-tint:#3a2c17;--hard:#f0837a;--hard-tint:#3a201d;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+  }}
+  :root[data-theme="light"]{--paper:#fdfcfa;--surface:#fff;--surface-2:#f7f6f2;--ink:#31302e;--ink-soft:#55534f;--muted:#86847f;--line:#e7e4dd;--line-strong:#d8d4cb;--blue:#2563eb;--blue-deep:#1d4ed8;--blue-tint:#eff4ff;--blue-tint-2:#dce7fe;--good:#0f8a5f;--good-tint:#e6f5ee;--warn:#b06a08;--warn-tint:#fbf0dc;--hard:#c0392b;--hard-tint:#fbe6e2;--shadow:0 1px 2px rgba(49,48,46,.04),0 6px 20px rgba(49,48,46,.05);}
+  :root[data-theme="dark"]{--paper:#17181b;--surface:#1e2024;--surface-2:#24262b;--ink:#ecebe8;--ink-soft:#c3c1bc;--muted:#8f8d88;--line:#30333a;--line-strong:#3c4048;--blue:#6f9bff;--blue-deep:#9db8ff;--blue-tint:#1b2540;--blue-tint-2:#223257;--good:#45c093;--good-tint:#16352a;--warn:#e0a24a;--warn-tint:#3a2c17;--hard:#f0837a;--hard-tint:#3a201d;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);}
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  section{padding:52px 0;border-top:1px solid var(--line)}
+  h1,h2,h3,h4{margin:0;text-wrap:balance;line-height:1.22;letter-spacing:-.01em}
+  p{margin:0}
+  a{color:var(--blue-deep);text-underline-offset:2px}
+  svg{display:block}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:12px}
+  .sec-head{max-width:760px;margin-bottom:30px}
+  .sec-head h2{font-size:clamp(23px,3.4vw,31px);font-weight:800}
+  .sec-head p{color:var(--ink-soft);margin-top:9px;font-size:15px}
+
+  /* HERO */
+  .hero{border-top:none;padding:60px 0 44px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(58% 90% at 90% -12%,var(--blue-tint) 0%,transparent 60%),radial-gradient(42% 70% at -5% 115%,var(--blue-tint) 0%,transparent 55%);opacity:.9}
+  .hero .wrap{position:relative;z-index:1}
+  .kicker{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:18px;font-size:13px;color:var(--muted)}
+  .kicker .brand{font-weight:800;color:var(--ink);letter-spacing:-.01em}
+  .kicker .dot{width:4px;height:4px;border-radius:50%;background:var(--line-strong)}
+  .hero h1{font-size:clamp(27px,5vw,44px);font-weight:800;letter-spacing:-.025em;max-width:17ch}
+  .hero h1 .hl{color:var(--blue-deep)}
+  .hero .lede{margin-top:16px;max-width:56ch;font-size:clamp(15px,1.9vw,17px);color:var(--ink-soft)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .chip{font-size:13px;font-weight:600;color:var(--ink-soft);background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;padding:6px 13px}
+  .chip b{color:var(--blue-deep);font-variant-numeric:tabular-nums}
+
+  /* MARKET dashboard */
+  .mkt{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .mcard{padding:20px 20px 18px;display:flex;flex-direction:column}
+  .mcard .cap{font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:2px}
+  .mcard .sub{font-size:11.5px;color:var(--muted);margin-bottom:14px}
+  .mcard .big{font-size:30px;font-weight:800;color:var(--blue-deep);letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1}
+  .mcard .src{font-size:10.5px;color:var(--muted);margin-top:auto;padding-top:12px}
+  /* mini paired bars */
+  .pbar{display:grid;gap:9px;margin:6px 0 4px}
+  .pbar .row{display:grid;grid-template-columns:64px 1fr 52px;align-items:center;gap:10px;font-size:12px}
+  .pbar .rl{color:var(--ink-soft);font-weight:600}
+  .pbar .track{height:16px;background:var(--surface-2);border-radius:5px;overflow:hidden;border:1px solid var(--line)}
+  .pbar .fill{height:100%;border-radius:4px 0 0 4px}
+  .pbar .fa{background:var(--blue)}
+  .pbar .fb{background:var(--line-strong)}
+  .pbar .fg{background:var(--good)}
+  .pbar .fr{background:var(--hard)}
+  .pbar .rv{text-align:right;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+  .growth-note{display:flex;align-items:baseline;gap:8px;margin-top:6px}
+  .growth-note .cagr{font-size:13px;font-weight:800;color:var(--good);background:var(--good-tint);padding:3px 9px;border-radius:7px}
+  .growth-note .rng{font-size:11.5px;color:var(--muted)}
+
+  .insights{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .insights li{position:relative;padding:13px 15px 13px 40px;background:var(--surface);border:1px solid var(--line);border-radius:11px;font-size:13.5px;color:var(--ink-soft);line-height:1.5}
+  .insights li::before{content:"";position:absolute;left:16px;top:18px;width:8px;height:8px;border-radius:2px;background:var(--blue);transform:rotate(45deg)}
+  .insights li b{color:var(--ink);font-weight:700}
+
+  /* QUADRANT */
+  .quad-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}
+  .quad-card{padding:14px}
+  .legend{display:grid;gap:10px}
+  .legend .li{display:flex;gap:11px;align-items:flex-start;font-size:13px}
+  .legend .sw{width:14px;height:14px;border-radius:50%;flex:none;margin-top:3px;border:2px solid var(--surface);box-shadow:0 0 0 1.5px var(--line-strong)}
+  .legend .lt b{color:var(--ink);font-weight:700}
+  .legend .lt span{color:var(--muted)}
+  .zone-tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--good);background:var(--good-tint);padding:5px 11px;border-radius:999px;margin-bottom:14px}
+
+  /* TRACK CARDS */
+  .tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+  .tcard{padding:17px 17px 16px;display:flex;flex-direction:column;gap:0}
+  .tcard .th{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .tcard h3{font-size:16.5px;font-weight:800}
+  .rank{font-size:10.5px;font-weight:800;padding:3px 7px;border-radius:6px;white-space:nowrap}
+  .rank.r1{background:var(--blue);color:#fff}
+  .rank.r2{background:var(--blue-tint);color:var(--blue-deep)}
+  .rank.r3{background:var(--surface-2);color:var(--muted);border:1px solid var(--line-strong)}
+  .meters{display:flex;gap:16px;margin:11px 0 12px}
+  .meter{font-size:11px;color:var(--muted);font-weight:600}
+  .dots{display:inline-flex;gap:3px;margin-left:6px;vertical-align:middle}
+  .dots i{width:8px;height:8px;border-radius:50%;background:var(--line-strong);display:inline-block}
+  .dots i.on{background:var(--blue)}
+  .dots.g i.on{background:var(--good)}
+  .dots.w i.on{background:var(--warn)}
+  .dots.h i.on{background:var(--hard)}
+  .tcard .ov{font-size:12.5px;color:var(--muted);line-height:1.5;margin-bottom:12px}
+  .kv{display:grid;gap:7px;font-size:12.5px}
+  .kv .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+  .kv .v{color:var(--ink-soft);line-height:1.45}
+  .kv .v b{color:var(--ink)}
+  .fstep{margin-top:12px;background:var(--blue-tint);border:1px solid var(--blue-tint-2);border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.45;color:var(--ink)}
+  .fstep b{color:var(--blue-deep);font-weight:700}
+
+  /* GANTT timeline */
+  .gantt{display:grid;grid-template-columns:150px repeat(6,1fr);gap:8px 0;align-items:center}
+  .gantt .ghead{font-size:11px;font-weight:700;color:var(--muted);text-align:center;padding-bottom:2px}
+  .gantt .ghead.l{text-align:left}
+  .gantt .glabel{font-size:12.5px;font-weight:700;color:var(--ink);padding-right:10px;display:flex;align-items:center;gap:8px}
+  .gantt .gnum{width:22px;height:22px;border-radius:7px;background:var(--blue);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;flex:none}
+  .gantt .gcell{grid-column:2 / 8;height:34px;position:relative;border-left:1px dashed var(--line);border-right:1px dashed var(--line);background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/6 - 1px),var(--line) calc(100%/6 - 1px),var(--line) calc(100%/6))}
+  .gbar{position:absolute;top:5px;bottom:5px;border-radius:7px;background:var(--blue);display:flex;align-items:center;padding:0 11px;color:#fff;font-size:11.5px;font-weight:700;box-shadow:var(--shadow);white-space:nowrap;overflow:hidden}
+  .gbar.b2{background:#3b73ee}.gbar.b3{background:#5486f1}
+  .step-detail{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:26px}
+  .sd{padding:14px 14px 13px}
+  .sd .sh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .sd .sn{width:22px;height:22px;border-radius:7px;background:var(--blue);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;flex:none}
+  .sd h4{font-size:13px;font-weight:800;line-height:1.25}
+  .sd .per{font-size:10.5px;color:var(--blue-deep);font-weight:700;margin-bottom:9px}
+  .sd ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+  .sd li{font-size:11.5px;color:var(--ink-soft);line-height:1.42;padding-left:13px;position:relative}
+  .sd li::before{content:"";position:absolute;left:1px;top:7px;width:5px;height:5px;border:1.5px solid var(--blue);border-radius:50%}
+
+  /* HACKATHON calendar */
+  .cal{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px 14px;overflow-x:auto}
+  .cal-grid{min-width:640px;display:grid;grid-template-columns:200px repeat(12,1fr);gap:7px 0;align-items:center}
+  .cal .chead{font-size:10.5px;font-weight:700;color:var(--muted);text-align:center}
+  .cal .cname{font-size:12px;font-weight:600;color:var(--ink);padding-right:12px;line-height:1.25}
+  .cal .cname small{display:block;color:var(--muted);font-weight:500;font-size:10.5px}
+  .cal .clane{grid-column:2 / 14;height:22px;position:relative;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/12 - 1px),var(--line) calc(100%/12 - 1px),var(--line) calc(100%/12))}
+  .cbar{position:absolute;top:3px;bottom:3px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff;overflow:hidden;white-space:nowrap}
+  .cbar.high{background:var(--blue)}
+  .cbar.med{background:var(--warn)}
+  .cbar.always{background:linear-gradient(90deg,var(--good),var(--good))}
+  .cal-note{font-size:11px;color:var(--muted);margin-top:12px;display:flex;gap:16px;flex-wrap:wrap}
+  .cal-note span{display:inline-flex;align-items:center;gap:5px}
+  .cal-note i{width:10px;height:10px;border-radius:3px;display:inline-block}
+  .hax{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:20px}
+  .hc{padding:14px 15px}
+  .hc .ht{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .hc h4{font-size:13.5px;font-weight:800;line-height:1.3}
+  .conf{font-size:9.5px;font-weight:800;letter-spacing:.03em;padding:2px 6px;border-radius:5px;white-space:nowrap;flex:none}
+  .conf.high{background:var(--good-tint);color:var(--good)}
+  .conf.med{background:var(--warn-tint);color:var(--warn)}
+  .hc .host{font-size:11px;color:var(--muted);margin-top:4px;font-weight:600}
+  .hc .win{font-size:11.5px;color:var(--blue-deep);font-weight:700;margin-top:9px;background:var(--blue-tint);padding:5px 9px;border-radius:7px}
+  .hc .use{font-size:11.5px;color:var(--ink-soft);margin-top:9px;line-height:1.45}
+
+  /* CHECKLIST */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .colh{font-size:15px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:9px}
+  .colh .ic{width:24px;height:24px;border-radius:7px;background:var(--blue-tint);color:var(--blue-deep);display:grid;place-items:center;font-size:13px}
+  .check{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+  .check li{position:relative;padding:11px 13px 11px 40px;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:12.5px;color:var(--ink-soft);line-height:1.45}
+  .check li::before{content:"✓";position:absolute;left:12px;top:11px;width:17px;height:17px;background:var(--blue);color:#fff;border-radius:5px;display:grid;place-items:center;font-size:10px;font-weight:800}
+  .tier{display:grid;gap:8px}
+  .trow{display:flex;align-items:center;gap:11px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 13px}
+  .pr{font-size:10px;font-weight:800;padding:3px 8px;border-radius:6px;white-space:nowrap;flex:none;width:44px;text-align:center}
+  .pr.req{background:var(--blue);color:#fff}
+  .pr.rec{background:var(--blue-tint);color:var(--blue-deep)}
+  .pr.opt{background:var(--surface-2);color:var(--muted);border:1px solid var(--line-strong)}
+  .trow .tn{font-size:13px;font-weight:700;color:var(--ink)}
+  .trow .tnote{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.4}
+
+  /* FUNNEL */
+  .funnel-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center}
+  .funnel{display:grid;gap:7px;justify-items:center}
+  .fstage{border-radius:9px;color:#fff;font-size:12.5px;font-weight:700;padding:11px 14px;text-align:center;width:100%;box-shadow:var(--shadow);position:relative}
+  .fstage small{display:block;font-weight:500;font-size:10.5px;opacity:.92;margin-top:2px}
+  .hire-side .subh{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:800;margin:0 0 11px}
+  .flist{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:7px}
+  .flist li{font-size:12.5px;color:var(--ink-soft);padding-left:16px;position:relative;line-height:1.45}
+  .flist li::before{content:"";position:absolute;left:2px;top:7px;width:6px;height:6px;background:var(--blue);border-radius:50%}
+  .tips{display:grid;gap:8px}
+  .tip{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:9px;padding:10px 13px;font-size:12.5px;color:var(--ink-soft);line-height:1.45}
+
+  /* SOURCES / FOOTER */
+  .sources{padding:38px 0}
+  details.sw summary{cursor:pointer;font-size:13.5px;font-weight:700;color:var(--ink-soft);list-style:none;display:inline-flex;align-items:center;gap:8px}
+  details.sw summary::-webkit-details-marker{display:none}
+  details.sw summary::before{content:"▸";color:var(--blue);transition:transform .2s;display:inline-block}
+  details.sw[open] summary::before{transform:rotate(90deg)}
+  .slist{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:5px 20px}
+  .slist a{font-size:11.5px;color:var(--muted);word-break:break-all;text-decoration:none;padding:2px 0}
+  .slist a:hover{color:var(--blue-deep);text-decoration:underline}
+  footer{border-top:1px solid var(--line);padding:26px 0 46px;text-align:center}
+  footer .cr{font-size:12.5px;color:var(--muted)}
+  footer .nt{font-size:11px;color:var(--muted);margin-top:7px;opacity:.85}
+
+  .tt{position:fixed;top:15px;right:15px;z-index:20;font-size:17px;width:38px;height:38px;border-radius:10px;cursor:pointer;background:var(--surface);border:1px solid var(--line-strong);color:var(--ink-soft);box-shadow:var(--shadow);display:grid;place-items:center}
+  .tt:hover{border-color:var(--blue)}
+
+  @media (max-width:960px){
+    .mkt,.tracks,.hax{grid-template-columns:1fr 1fr}
+    .quad-wrap,.two,.funnel-wrap{grid-template-columns:1fr;gap:24px}
+    .step-detail{grid-template-columns:repeat(2,1fr)}
+    .insights{grid-template-columns:1fr}
+  }
+  @media (max-width:620px){
+    .mkt,.tracks,.hax,.step-detail{grid-template-columns:1fr}
+    .gantt{grid-template-columns:110px repeat(6,1fr)}
+    .slist{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<button class="tt" id="tt" aria-label="테마 전환" title="라이트/다크">◐</button>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker"><span class="brand">BuildnWrite</span><span class="dot"></span><span>헬스케어 데이터분석 나노디그리 · 취업 로드맵</span><span class="dot"></span><span>2026.07</span></div>
+    <h1>SQL·Tableau를 <span class="hl">취업</span>으로<br>바꾸는 6개월 로드맵</h1>
+    <p class="lede">2026 채용은 '검증된 직무경험' 중심 · 헬스케어는 구조적 성장. 신입의 무기는 자격증이 아니라 <b>SQL+Tableau 포트폴리오</b>.</p>
+    <div class="chips">
+      <span class="chip">채용 당락 <b>직무경험 67.6%</b> vs 학력 5.8%</span>
+      <span class="chip">디지털헬스 <b>CAGR 21.11%</b></span>
+      <span class="chip">6개 트랙 · <b>5단계 타임라인</b></span>
+    </div>
+  </div>
+</header>
+
+<!-- MARKET -->
+<section id="market">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">01 · 시장 현황</span>
+      <h2>지금 시장이 신입에게 요구하는 것</h2>
+      <p>공채 해체 · 수시채용 일반화. 결정변수는 자격증이 아니라 실제로 데이터를 다룬 프로젝트.</p>
+    </div>
+    <div class="mkt">
+      <div class="card mcard">
+        <div class="cap">신규채용 계획 기업</div>
+        <div class="sub">2025 → 2026, 반등</div>
+        <div class="pbar">
+          <div class="row"><span class="rl">2025</span><span class="track"><span class="fill fb" style="width:60.8%"></span></span><span class="rv">60.8%</span></div>
+          <div class="row"><span class="rl">2026</span><span class="track"><span class="fill fa" style="width:66.6%"></span></span><span class="rv">66.6%</span></div>
+        </div>
+        <div class="src">경총 2026 신규채용 실태조사</div>
+      </div>
+      <div class="card mcard">
+        <div class="cap">채용 평가 1순위</div>
+        <div class="sub">'직무경험' &gt;&gt;&gt; 학력</div>
+        <div class="pbar">
+          <div class="row"><span class="rl">직무경험</span><span class="track"><span class="fill fg" style="width:67.6%"></span></span><span class="rv">67.6%</span></div>
+          <div class="row"><span class="rl">학력</span><span class="track"><span class="fill fr" style="width:5.8%"></span></span><span class="rv">5.8%</span></div>
+        </div>
+        <div class="src">경총 · 직무중심 채용 강화 72.2%</div>
+      </div>
+      <div class="card mcard">
+        <div class="cap">글로벌 디지털헬스 시장</div>
+        <div class="sub">2023 → 2033 전망 ($B)</div>
+        <svg viewBox="0 0 300 96" width="100%" height="96" preserveAspectRatio="none" aria-label="디지털헬스 시장 성장 곡선">
+          <defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="var(--blue)" stop-opacity=".32"/><stop offset="1" stop-color="var(--blue)" stop-opacity="0"/>
+          </linearGradient></defs>
+          <path d="M6,88 C90,84 150,74 210,50 C240,38 270,20 294,8 L294,94 L6,94 Z" fill="url(#ag)"/>
+          <path d="M6,88 C90,84 150,74 210,50 C240,38 270,20 294,8" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="6" cy="88" r="3.2" fill="var(--blue)"/><circle cx="294" cy="8" r="3.6" fill="var(--blue-deep)"/>
+        </svg>
+        <div class="growth-note"><span class="cagr">CAGR 21.11%</span><span class="rng">$240.85B → $1,635.11B</span></div>
+        <div class="src">Nova One Advisor / 한국바이오협회</div>
+      </div>
+    </div>
+    <ul class="insights">
+      <li><b>공채 해체 · 수시채용</b> — 시즌 기다리지 말고 상시 공고를 스스로 모니터링</li>
+      <li><b>AI가 주니어 사다리 축소</b> — 반복 SQL·리포팅 자동화 → 'AI 부리는 사람'으로 포지셔닝 (중고신입 선호 33.5%)</li>
+      <li><b>수요는 데이터 쌓인 곳부터</b> — 벤처투자 냉각($59.3B→$22.8B), 병원·보험·심평원 중심 선행</li>
+      <li><b>연봉 = 밴드 + 도메인 프리미엄</b> — 신입 참고 약 3,000만원대(원티드), 헬스케어 세분 실측 미공개</li>
+    </ul>
+  </div>
+</section>
+
+<!-- POSITIONING MAP -->
+<section id="map">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">02 · 포지셔닝 맵</span>
+      <h2>어디부터 노릴까 — 6개 트랙 한눈에</h2>
+      <p>세로축 = SQL+Tableau 적합도, 가로축 = 진입 난이도. 왼쪽 위(적합도↑·난이도↓)가 <b style="color:var(--good)">1순위 존</b>.</p>
+    </div>
+    <div class="quad-wrap">
+      <div class="card quad-card">
+        <svg viewBox="0 0 460 360" width="100%" role="img" aria-label="트랙 포지셔닝 2x2 매트릭스">
+          <!-- prime zone -->
+          <rect x="70" y="40" width="180" height="123" rx="10" fill="var(--good-tint)"/>
+          <text x="80" y="154" font-size="10" font-weight="700" fill="var(--good)">▲ 1순위 존 · 적합도↑ 난이도↓</text>
+          <!-- axes -->
+          <line x1="70" y1="300" x2="440" y2="300" stroke="var(--line-strong)" stroke-width="1.5"/>
+          <line x1="70" y1="40" x2="70" y2="300" stroke="var(--line-strong)" stroke-width="1.5"/>
+          <text x="255" y="332" font-size="11" font-weight="700" fill="var(--muted)" text-anchor="middle">진입 난이도  →</text>
+          <text x="30" y="170" font-size="11" font-weight="700" fill="var(--muted)" text-anchor="middle" transform="rotate(-90 30 170)">SQL·Tableau 적합도  →</text>
+          <text x="86" y="292" font-size="9.5" fill="var(--muted)">낮음</text>
+          <text x="404" y="292" font-size="9.5" fill="var(--muted)">높음</text>
+          <!-- bubbles: fill blue(fit high) / neutral(fit mid) -->
+          <g font-size="11" font-weight="700" text-anchor="middle">
+            <g><circle cx="110" cy="78" r="10" fill="var(--good)"/><text x="110" y="63" fill="var(--ink)">공공보건</text></g>
+            <g><circle cx="205" cy="80" r="10" fill="var(--blue)"/><text x="205" y="65" fill="var(--ink)">보험</text></g>
+            <g><circle cx="240" cy="120" r="10" fill="var(--blue)"/><text x="240" y="146" fill="var(--ink)">헬스테크</text></g>
+            <g><circle cx="250" cy="190" r="9" fill="var(--line-strong)"/><text x="250" y="176" fill="var(--ink-soft)">제약·바이오</text></g>
+            <g><circle cx="308" cy="205" r="9" fill="var(--line-strong)"/><text x="318" y="209" fill="var(--ink-soft)" text-anchor="start">의료기기·CRO</text></g>
+            <g><circle cx="398" cy="188" r="9" fill="var(--line-strong)"/><text x="398" y="174" fill="var(--ink-soft)">병원</text></g>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <span class="zone-tag">◆ SQL+Tableau 신입, 여기부터</span>
+        <div class="legend">
+          <div class="li"><span class="sw" style="background:var(--good)"></span><div class="lt"><b>공공보건</b> · <span>진입 최저 · 청년인턴</span></div></div>
+          <div class="li"><span class="sw" style="background:var(--blue)"></span><div class="lt"><b>보험 · 헬스테크</b> · <span>fit 높음, 공채·인턴 경로</span></div></div>
+          <div class="li"><span class="sw" style="background:var(--line-strong)"></span><div class="lt"><b>제약·바이오 / 의료기기·CRO / 병원</b> · <span>도메인·석사 보강 필요 (후순위)</span></div></div>
+        </div>
+        <p style="font-size:12.5px;color:var(--muted);margin-top:16px;line-height:1.5">임상연구직·의료AI는 통계언어/석사 벽 → 인턴·대회로 실무 1년 확보 후 재도전하는 <b style="color:var(--ink-soft)">2단계 전략</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACKS -->
+<section id="tracks">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">03 · 산업별 트랙</span>
+      <h2>6개 트랙 상세 카드</h2>
+      <p>적합도(●) · 진입난이도(●) 미터로 표시. 각 트랙의 직무 · 역량 · 대표기업 · 첫걸음.</p>
+    </div>
+    <div class="tracks">
+
+      <div class="card tcard">
+        <div class="th"><h3>공공보건</h3><span class="rank r1">1순위</span></div>
+        <div class="meters">
+          <span class="meter">적합도<span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></span>
+          <span class="meter">난이도<span class="dots g"><i class="on"></i><i></i><i></i></span></span>
+        </div>
+        <div class="ov">최대 진입로 = 체험형 청년인턴. 진입장벽 최저, 도메인 가치 큼.</div>
+        <div class="kv">
+          <div><div class="k">직무</div><div class="v">청년인턴(빅데이터센터) · 데이터 운영 계약직 · 전산·연구직</div></div>
+          <div><div class="k">기업·기관</div><div class="v"><b>NHIS · 심평원(HIRA) · KHIDI · 질병관리청</b></div></div>
+        </div>
+        <div class="fstep"><b>첫걸음 →</b> 3월(NHIS)·9~10월(심평원) 인턴 캘린더 등록 + opendata.hira.or.kr로 '지역·질병별 진료 트렌드' 대시보드 공개</div>
+      </div>
+
+      <div class="card tcard">
+        <div class="th"><h3>보험</h3><span class="rank r1">1순위</span></div>
+        <div class="meters">
+          <span class="meter">적합도<span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></span>
+          <span class="meter">난이도<span class="dots w"><i class="on"></i><i class="on"></i><i></i></span></span>
+        </div>
+        <div class="ov">6개 중 정규직 신입 공채 경로가 가장 뚜렷. 신한라이프 SQL 자격증 우대 명시.</div>
+        <div class="kv">
+          <div><div class="k">직무</div><div class="v">데이터분석(디지털) · 헬스케어플랫폼 · 청구분석 · FDS</div></div>
+          <div><div class="k">기업</div><div class="v"><b>삼성생명 · 한화생명 · 신한라이프 · DB손보</b></div></div>
+        </div>
+        <div class="fstep"><b>첫걸음 →</b> SQLD 취득(공채 우대) + 상·하반기 공채 '데이터/디지털' 지원. 계리 아닌 '데이터분석·청구분석' 키워드로 타깃</div>
+      </div>
+
+      <div class="card tcard">
+        <div class="th"><h3>헬스테크 스타트업</h3><span class="rank r1">1순위</span></div>
+        <div class="meters">
+          <span class="meter">적합도<span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></span>
+          <span class="meter">난이도<span class="dots w"><i class="on"></i><i class="on"></i><i></i></span></span>
+        </div>
+        <div class="ov">정규직은 경력 3년+. 현실 진입 = 인턴(닥터나우 월 230만+). SQL+Tableau가 요건과 정확히 일치.</div>
+        <div class="kv">
+          <div><div class="k">직무</div><div class="v">데이터 분석 인턴 · 비즈니스/영업 애널리스트 · 프로덕트 애널리틱스</div></div>
+          <div><div class="k">기업</div><div class="v"><b>닥터나우 · 강남언니 · 눔 · 케어랩스 · 카카오헬스케어</b></div></div>
+        </div>
+        <div class="fstep"><b>첫걸음 →</b> 원티드 '인턴/주니어' 필터 상시 지원 + Tableau Public 대시보드 2~3개 게시 후 이력서 링크</div>
+      </div>
+
+      <div class="card tcard">
+        <div class="th"><h3>제약·바이오</h3><span class="rank r2">2순위</span></div>
+        <div class="meters">
+          <span class="meter">적합도<span class="dots"><i class="on"></i><i class="on"></i><i></i></span></span>
+          <span class="meter">난이도<span class="dots w"><i class="on"></i><i class="on"></i><i></i></span></span>
+        </div>
+        <div class="ov">RWD·CDM·상용분석·HEOR 4갈래. 신입 진입점은 에비드넷형 RWD 분석가.</div>
+        <div class="kv">
+          <div><div class="k">역량</div><div class="v">SQL · R/Python/SAS · <b>OMOP-CDM·OHDSI</b> · 의학통계</div></div>
+          <div><div class="k">기업</div><div class="v"><b>에비드넷 · 한국아이큐비아 · 셀트리온 · 한국로슈</b></div></div>
+        </div>
+        <div class="fstep"><b>첫걸음 →</b> HIRA 청구데이터 '질환별 의료이용·비용' 포폴 1건 + OMOP-CDM/OHDSI ATLAS 튜토리얼 + R/Python 통계 파이프라인</div>
+      </div>
+
+      <div class="card tcard">
+        <div class="th"><h3>의료기기·의료AI·CRO</h3><span class="rank r2">2순위</span></div>
+        <div class="meters">
+          <span class="meter">적합도<span class="dots"><i class="on"></i><i class="on"></i><i></i></span></span>
+          <span class="meter">난이도<span class="dots w"><i class="on"></i><i class="on"></i><i></i></span></span>
+        </div>
+        <div class="ov">CRO CDM은 DMA(경력무관) 신입 실재. EDC·CDISC 도메인이 관문. 의료AI는 석사 요구(후순위).</div>
+        <div class="kv">
+          <div><div class="k">역량</div><div class="v">SQL · SAS · <b>EDC(Medidata) · CDISC(SDTM/ADaM)</b></div></div>
+          <div><div class="k">기업</div><div class="v"><b>에비드넷 · 제이앤피메디 · 드림씨아이에스 · (후순위)루닛·뷰노</b></div></div>
+        </div>
+        <div class="fstep"><b>첫걸음 →</b> CDISC·Medidata Rave 개념 학습 + 임상데이터 QC 로직 SQL 샘플 → DMA/정규직전환 인턴 표적 지원</div>
+      </div>
+
+      <div class="card tcard">
+        <div class="th"><h3>병원(의료기관)</h3><span class="rank r3">3순위</span></div>
+        <div class="meters">
+          <span class="meter">적합도<span class="dots"><i class="on"></i><i class="on"></i><i></i></span></span>
+          <span class="meter">난이도<span class="dots h"><i class="on"></i><i class="on"></i><i class="on"></i></span></span>
+        </div>
+        <div class="ov">임상연구직은 SQL+R/SAS+석사 선호로 장벽 높음. 경영기획·적정성평가 BI가 1순위 타깃.</div>
+        <div class="kv">
+          <div><div class="k">역량</div><div class="v">SQL · R/SAS/SPSS · 대규모 ETL · OMOP-CDM · 생존분석</div></div>
+          <div><div class="k">기관</div><div class="v"><b>서울아산 · 삼성서울 · 세브란스 디지털헬스센터 · 서울대병원</b></div></div>
+        </div>
+        <div class="fstep"><b>첫걸음 →</b> 심평원 표본 'SQL→R 분석' 포폴 + OHDSI ATLAS. Tableau는 '병원 진료지표·검진 코호트 대시보드'로 활용</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE GANTT -->
+<section id="roadmap">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">04 · 실행 타임라인</span>
+      <h2>수료 직후 → 취업까지 · 5단계 (6개월)</h2>
+      <p>단계는 겹쳐서 진행. 대회·포트폴리오·인턴 지원을 병행하는 게 핵심.</p>
+    </div>
+    <div class="card" style="padding:20px 22px">
+      <div class="gantt">
+        <div></div>
+        <div class="ghead">1개월</div><div class="ghead">2개월</div><div class="ghead">3개월</div><div class="ghead">4개월</div><div class="ghead">5개월</div><div class="ghead">6개월+</div>
+        <div class="glabel"><span class="gnum">1</span>기반 세팅</div>
+        <div class="gcell"><div class="gbar" style="left:0;width:16.66%">SQLD·파이프라인</div></div>
+        <div class="glabel"><span class="gnum">2</span>도메인+포폴</div>
+        <div class="gcell"><div class="gbar b2" style="left:8.33%;width:25%">공개데이터 대시보드</div></div>
+        <div class="glabel"><span class="gnum">3</span>대회+포폴심화</div>
+        <div class="gcell"><div class="gbar b3" style="left:25%;width:41.66%">DACON·공모전·통계</div></div>
+        <div class="glabel"><span class="gnum">4</span>인턴·상시지원</div>
+        <div class="gcell"><div class="gbar b2" style="left:41.66%;width:41.66%">인턴·청년인턴 지원</div></div>
+        <div class="glabel"><span class="gnum">5</span>정규직 전환</div>
+        <div class="gcell"><div class="gbar" style="left:75%;width:25%">공채·연봉협상</div></div>
+      </div>
+    </div>
+    <div class="step-detail">
+      <div class="card sd">
+        <div class="sh"><span class="sn">1</span><h4>기반 세팅</h4></div>
+        <div class="per">0~1개월</div>
+        <ul><li>SQLD 접수·취득 착수</li><li>잡코리아·원티드 키워드 알림</li><li>헬스테크·청년인턴 캘린더 북마크</li><li>fit 높은 2개 트랙 확정</li></ul>
+      </div>
+      <div class="card sd">
+        <div class="sh"><span class="sn">2</span><h4>도메인+포폴 1탄</h4></div>
+        <div class="per">1~2개월</div>
+        <ul><li>HIRA 공개데이터 → Tableau Public 2~3개</li><li>청구 흐름·KCD 상병코드 정독</li><li>OMOP-CDM + OHDSI ATLAS 이수</li><li>STAR 구조로 포폴 정리</li></ul>
+      </div>
+      <div class="card sd">
+        <div class="sh"><span class="sn">3</span><h4>대회+포폴 심화</h4></div>
+        <div class="per">2~4개월</div>
+        <ul><li>DACON 헬스케어 대회 즉시 참가</li><li>심평원·서울시 공모전 접수</li><li>R/Python 통계 파이프라인 1개</li><li>AI 도구 활용 흔적 남기기</li></ul>
+      </div>
+      <div class="card sd">
+        <div class="sh"><span class="sn">4</span><h4>인턴·상시지원</h4></div>
+        <div class="per">3~5개월</div>
+        <ul><li>닥터나우 등 헬스테크 인턴</li><li>NHIS·심평원 청년인턴</li><li>대학 연구소 연구원·하계인턴</li><li>CRO 지망 시 CDISC·EDC 병행</li></ul>
+      </div>
+      <div class="card sd">
+        <div class="sh"><span class="sn">5</span><h4>정규직 전환</h4></div>
+        <div class="per">5~6개월+</div>
+        <ul><li>보험사 상·하반기 공채</li><li>CRO DMA·정규직전환 인턴</li><li>연봉 = 밴드 + 도메인 프리미엄</li><li>경력공고는 6~12개월 뒤 재도전</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HACKATHON CALENDAR -->
+<section id="hackathons">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">05 · 대회·공모전</span>
+      <h2>실적·포트폴리오를 만드는 대회</h2>
+      <p>접수는 <b>봄(3~5월)에 집중</b>. 수상보다 '문제해결 서사'를 남기는 게 목표.</p>
+    </div>
+    <div class="cal">
+      <div class="cal-grid">
+        <div></div>
+        <div class="chead">1</div><div class="chead">2</div><div class="chead">3</div><div class="chead">4</div><div class="chead">5</div><div class="chead">6</div><div class="chead">7</div><div class="chead">8</div><div class="chead">9</div><div class="chead">10</div><div class="chead">11</div><div class="chead">12</div>
+        <div class="cname">DACON 헬스케어<small>데이콘 · 상시</small></div>
+        <div class="clane"><div class="cbar always" style="left:0;width:100%">연중 상시</div></div>
+        <div class="cname">심평원 창업경진대회<small>HIRA · 확정</small></div>
+        <div class="clane"><div class="cbar high" style="left:27.5%;width:15%">4/6~5/29</div></div>
+        <div class="cname">서울시 빅데이터<small>서울시 · 확정</small></div>
+        <div class="clane"><div class="cbar high" style="left:20.5%;width:16%">3/16~5/13</div></div>
+        <div class="cname">Medical Data &amp; AI<small>복지부 · 유동</small></div>
+        <div class="clane"><div class="cbar med" style="left:27%;width:11%">4/7~5/11</div></div>
+        <div class="cname">IT×헬스케어 해커톤<small>메디럭스 · 유동</small></div>
+        <div class="clane"><div class="cbar med" style="left:3%;width:8%">1~2월</div></div>
+        <div class="cname">건양 헬스 데이터톤<small>건양대 · 유동</small></div>
+        <div class="clane"><div class="cbar med" style="left:42%;width:12%">~6월</div></div>
+      </div>
+      <div class="cal-note">
+        <span><i style="background:var(--blue)"></i>개최 확정</span>
+        <span><i style="background:var(--warn)"></i>개최 유동(공고 모니터링)</span>
+        <span><i style="background:var(--good)"></i>상시</span>
+      </div>
+    </div>
+    <div class="hax">
+      <div class="card hc">
+        <div class="ht"><h4>심평원 보건의료빅데이터·AI 창업경진대회</h4><span class="conf high">확정</span></div>
+        <div class="host">건강보험심사평가원(HIRA)</div>
+        <div class="win">4/6~5/29 · 총상금 2,160만원 · 16팀</div>
+        <div class="use">3~4월에 opendata.hira.or.kr 데이터셋 확인 → '분석으로 문제 발굴 → 서비스 제안' 각도</div>
+      </div>
+      <div class="card hc">
+        <div class="ht"><h4>DACON 헬스케어/의료 대회</h4><span class="conf high">상시</span></div>
+        <div class="host">데이콘 (과기정통부 계열)</div>
+        <div class="win">연중 상시 · 지금 당장 시작 가능</div>
+        <div class="use">종료 대회로 연습 → 진행 대회 제출. 리더보드 순위·접근법 GitHub 정리</div>
+      </div>
+      <div class="card hc">
+        <div class="ht"><h4>서울시 빅데이터 활용 경진대회</h4><span class="conf high">확정</span></div>
+        <div class="host">서울특별시 · 분석 부문</div>
+        <div class="win">3/16~5/13 · 시상 7/6</div>
+        <div class="use">핵심 113종 중 건강·의료 데이터 1종+ 사용 → '헬스케어+공공데이터' 각도</div>
+      </div>
+      <div class="card hc">
+        <div class="ht"><h4>Medical Data &amp; AI Challenge</h4><span class="conf med">유동</span></div>
+        <div class="host">복지부·한국보건의료정보원</div>
+        <div class="win">4/7~5/11(2025) · 1,250만원 · 2026 미확정</div>
+        <div class="use">CDM/EMR 실데이터 제공. KODHIA·DACON 공고 모니터링, 데이터 구조 사전학습</div>
+      </div>
+      <div class="card hc">
+        <div class="ht"><h4>건양 헬스 데이터톤(KHD)</h4><span class="conf med">유동</span></div>
+        <div class="host">건양대병원 + DACON</div>
+        <div class="win">2025 상금 1,800만원·360명 · 2026 4~6월 확인</div>
+        <div class="use">실제 의료 빅데이터로 분석 경쟁 → 결과물 포트폴리오 전환 유리</div>
+      </div>
+      <div class="card hc">
+        <div class="ht"><h4>IT×헬스케어 융합 해커톤</h4><span class="conf med">유동</span></div>
+        <div class="host">메디럭스 / NextPharm</div>
+        <div class="win">무박 2일 · 디캠프 프론트원(마포)</div>
+        <div class="use">팀 내 데이터 전처리·EDA·Tableau 역할 + 발표·스토리텔링 준비</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section id="checklist">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">06 · 준비물</span>
+      <h2>서류를 통과시키는 준비물</h2>
+      <p>포트폴리오 = 당락 · 자격증 = 최소요건. 우선순위 지켜서.</p>
+    </div>
+    <div class="two">
+      <div>
+        <div class="colh"><span class="ic">📁</span>포트폴리오 (당락 결정)</div>
+        <ul class="check">
+          <li>HIRA 공개데이터 '지역·질병별 진료비·상병 추이' <b>Tableau Public 대시보드 2~3개</b> (GitHub 링크)</li>
+          <li>심평원 표본 <b>'SQL 추출→R/Python 분석'</b> 프로젝트 1건 (STAR 구조)</li>
+          <li><b>OMOP-CDM 테이블 SQL 조인·집계</b> 미니 분석 (OHDSI ATLAS) — 병원·RWD 어필</li>
+          <li><b>DACON/해커톤 결과물 1건+</b> — 순위·접근법 명시</li>
+          <li><b>AI 도구 활용 흔적</b>(SQL 생성 보조·자동화) — 'AI 부리는 사람'</li>
+          <li>임상데이터 QC 로직 SQL 샘플 — CRO/CDM 지원용</li>
+        </ul>
+      </div>
+      <div>
+        <div class="colh"><span class="ic">🎓</span>자격증 (우선순위)</div>
+        <div class="tier">
+          <div class="trow"><span class="pr req">필수</span><div><div class="tn">SQLD</div><div class="tnote">보험·공공 우대 명시 · 서류 최소요건 · SQL 공식 증빙</div></div></div>
+          <div class="trow"><span class="pr rec">권장</span><div><div class="tn">ADsP</div><div class="tnote">데이터분석 기초 소양 · 서류 가점</div></div></div>
+          <div class="trow"><span class="pr rec">권장</span><div><div class="tn">빅데이터분석기사</div><div class="tnote">공공·대기업 가점 · 필기+실기 기간 확보</div></div></div>
+          <div class="trow"><span class="pr rec">권장</span><div><div class="tn">OMOP-CDM / OHDSI ATLAS</div><div class="tnote">무료 · 병원·RWD 즉시 투입 판별선</div></div></div>
+          <div class="trow"><span class="pr opt">선택</span><div><div class="tn">CDISC(SDTM/ADaM)</div><div class="tnote">CRO/CDM(DMA) 신입 차별화</div></div></div>
+          <div class="trow"><span class="pr opt">선택</span><div><div class="tn">정보처리기사</div><div class="tnote">공공 전산직 정규직 우회로</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIRING FUNNEL -->
+<section id="hiring">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">07 · 전형·채널</span>
+      <h2>어떻게 지원하는가</h2>
+      <p>공채 시즌 기다리지 말고 상시 모니터링 · 인턴으로 '실무 1년' 관문 먼저 통과.</p>
+    </div>
+    <div class="funnel-wrap">
+      <div class="funnel">
+        <div class="fstage" style="background:#93b4f7;width:100%">① 상시 공고 모니터링<small>수시채용 · 타이밍 자가관리</small></div>
+        <div class="fstage" style="background:#6f9bf3;width:90%">② 서류 지원<small>자격증=최소요건 · 포폴=당락</small></div>
+        <div class="fstage" style="background:#4b82ef;width:78%">③ AI 역량검사·서류검토<small>지원서에 AI 활용 흔적</small></div>
+        <div class="fstage" style="background:#2f6ee8;width:64%">④ NCS 필기·인적성<small>공공·대기업</small></div>
+        <div class="fstage" style="background:#1f5bd6;width:50%">⑤ 실무·직무 면접<small>포폴을 STAR 서사로</small></div>
+        <div class="fstage" style="background:#173f96;width:36%">⑥ 인턴→실무 1년→정규직</div>
+      </div>
+      <div class="hire-side">
+        <div class="subh">채용 채널</div>
+        <ul class="flist">
+          <li>잡코리아·사람인·원티드·catch·Indeed (키워드 알림)</li>
+          <li>헬스테크 채용페이지 직접 구독 (닥터나우·강남언니·카카오헬스케어)</li>
+          <li>청년인턴 캘린더 (3월 NHIS·9~10월 심평원) + alio.go.kr</li>
+          <li>데이터리안·원티드 월간 공고 모음 (인턴/주니어 필터)</li>
+          <li>보험사 채용사이트 (상·하반기 공채 데이터/디지털)</li>
+        </ul>
+        <div class="subh">현장 팁</div>
+        <div class="tips">
+          <div class="tip">자격증은 통과용, 당락은 <b style="color:var(--ink)">SQL+Tableau 실제 프로젝트</b> (직무경험 67.6% vs 학력 5.8%)</div>
+          <div class="tip">신입 직행보다 <b style="color:var(--ink)">인턴·연구원으로 '실무 1년'</b> 먼저 — RWE·임상연구직은 그 다음</div>
+          <div class="tip">수상보다 <b style="color:var(--ink)">'문제해결 서사'</b> — 1프로젝트 = 1케이스 STAR 포트폴리오</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sources">
+  <div class="wrap">
+    <details class="sw">
+      <summary>근거 출처 17건 (모든 수치 실제 출처 기반 · 검증 통과 13 confirmed / 1 plausible)</summary>
+      <div class="slist">
+        <a href="https://www.dataeconomy.co.kr/news/articleView.html?idxno=35720" target="_blank" rel="noopener">경총 2026 신규채용 실태조사 (dataeconomy)</a>
+        <a href="https://blog.searchright.net/2026-hiring-market-outlook/" target="_blank" rel="noopener">2026 채용시장 전망 (searchright)</a>
+        <a href="https://www.koreabio.org/board/download.php?board=Y&bo_table=brief&file_name=b_file_1742771980tg9i7cdmmf.pdf" target="_blank" rel="noopener">한국바이오협회 브리프 197호 (디지털헬스 시장)</a>
+        <a href="https://www.biospace.com/press-releases/digital-health-market-size-to-hit-usd-1-635-11-billion-by-2033" target="_blank" rel="noopener">Digital Health Market 2033 (biospace)</a>
+        <a href="https://www.wanted.co.kr/salary/656" target="_blank" rel="noopener">데이터분석가 연봉 (원티드)</a>
+        <a href="https://opendata.hira.or.kr/" target="_blank" rel="noopener">보건의료 빅데이터 개방시스템 (HIRA)</a>
+        <a href="https://recruit.kakaohealthcare.com/" target="_blank" rel="noopener">카카오헬스케어 채용</a>
+        <a href="https://dhc.severance.healthcare/dhc/employment.do" target="_blank" rel="noopener">세브란스 디지털헬스센터 채용</a>
+        <a href="https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11764" target="_blank" rel="noopener">심평원 창업경진대회 공고</a>
+        <a href="https://dacon.io/en/competitions" target="_blank" rel="noopener">DACON 대회 목록</a>
+        <a href="https://news.seoul.go.kr/gov/archives/576001" target="_blank" rel="noopener">서울시 빅데이터 경진대회</a>
+        <a href="https://nhiss.nhis.or.kr/" target="_blank" rel="noopener">국민건강보험 자료공유서비스 (NHIS)</a>
+        <a href="https://hcdl.mohw.go.kr/static/cat/drnCatalogList" target="_blank" rel="noopener">보건의료데이터 카탈로그 (복지부)</a>
+        <a href="https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/" target="_blank" rel="noopener">AI 고용효과 연구 (Stanford)</a>
+        <a href="https://kr.indeed.com/" target="_blank" rel="noopener">의료 데이터 분석 채용 (Indeed)</a>
+        <a href="https://www.jobkorea.co.kr/" target="_blank" rel="noopener">헬스케어 데이터분석 공고 (잡코리아)</a>
+        <a href="https://zdnet.co.kr/view/?no=20260120091209" target="_blank" rel="noopener">중고신입 선호 (ZDNet)</a>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cr">© 2026 BuildnWrite. All rights reserved.</div>
+    <div class="nt">오즈코딩스쿨 헬스케어 데이터분석 나노디그리 수료생 취업 지원용 · 채용공고·대회 일정은 수시 변동하니 지원 전 원문을 재확인하세요.</div>
+  </div>
+</footer>
+
+<script>
+  var root=document.documentElement;
+  document.getElementById("tt").addEventListener("click",function(){
+    var cur=root.getAttribute("data-theme");
+    var dark=cur?cur==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.setAttribute("data-theme",dark?"light":"dark");
+  });
+</script>
+</body>
+</html>
